@@ -21,7 +21,6 @@ ITの学習中です。
 ![Static Badge](https://img.shields.io/badge/php-php?style=for-the-badge&logo=php&logoColor=%23FFFFFF&color=%23777BB4)
 ![Static Badge](https://img.shields.io/badge/python-python?style=for-the-badge&logo=python&logoColor=%23FFFFFF&color=%233776AB)
 ![Static Badge](https://img.shields.io/badge/commonlisp-commonlisp?style=for-the-badge&logo=commonlisp&logoColor=%23FFFFFF&color=%23000000)
-![Static Badge](https://img.shields.io/badge/ubuntu-ubuntu?style=for-the-badge&logo=ubuntu&logoColor=%23FFFFFF&color=%23E95420)
 
 
 
